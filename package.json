@@ -1,0 +1,9 @@
+{
+  "name": "cyber-maps-x",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {"dev":"vite --host 0.0.0.0", "build":"tsc -b && vite build", "preview":"vite preview --host 0.0.0.0", "test":"vitest run"},
+  "dependencies": {"maplibre-gl":"5.6.2", "suncalc":"1.9.0"},
+  "devDependencies": {"@types/suncalc":"1.9.2", "@types/node":"22.15.30", "typescript":"5.8.3", "vite":"6.3.5", "vitest":"3.2.4"}
+}
